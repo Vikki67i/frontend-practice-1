@@ -1,0 +1,39 @@
+$primary-color: #3498db;
+$text-color: #333;
+$card-background: #f4f6f8;
+
+@mixin button-style($bg-color) {
+  padding: 10px 16px;
+  background-color: $bg-color;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  display: inline-block;
+}
+.product-card {
+  width: 320px;
+  padding: 20px;
+  background-color: $card-background;
+  border-radius: 10px;
+  text-align: center;
+  color: $text-color;
+
+  &__image {
+    width: 100%;
+    border-radius: 8px;
+  }
+
+  &__title {
+    font-size: 20px;
+    margin: 15px 0 10px;
+  }
+
+  &__description {
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+
+  &__button {
+    @include button-style($primary-color);
+  }
+}
